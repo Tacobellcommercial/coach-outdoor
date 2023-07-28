@@ -4,26 +4,27 @@ const router = express.Router();
 const Blog = require("../database/Blog.js");
 const User = require("../database/User.js");
 
-router.get("/blog/:id", (req, res)=>{
-  Blog.find({_id: req.params.id}).then(arrayOfDocuments=>{
-    if (arrayOfDocuments.length > 0){
+router.get("/blog/:id", async (req, res)=>{
 
-      const blogObject = arrayOfDocuments[0];
+  const arrayOfDocuments = await Blog.find({_id: req.params.id})
+  if (arrayOfDocuments.length > 0){
 
-      const metaDetails = {title: blogObject.title, description: blogObject.metaDescription}
 
-      User.find({_id: blogObject.userId}).then(userObject=>{
-        let userAboutInformation = {description: userObject[0].description, profilePicture: userObject[0].profilePicture}
-        Blog.find({}).then(recommendedBlogsArray=>{
-          res.render("BlogPage", {metaDetails: metaDetails, blogObject: blogObject, recommendedBlogs: recommendedBlogsArray.slice(0, 6), userAboutInformation});
-        })
+    const blogObject = arrayOfDocuments[0];
 
-      })
+    const metaDetails = {title: blogObject.title, description: blogObject.metaDescription}
 
-    }else{
-      res.render("Error");
-    }
-  })
+    const userObject = await User.find({_id: blogObject.userId});
+    let userAboutInformation = {description: userObject[0].description, profilePicture: userObject[0].profilePicture}
+
+    const recommendedBlogsArray = await Blog.find({});
+    res.render("BlogPage", {metaDetails: metaDetails, blogObject: blogObject, recommendedBlogs: recommendedBlogsArray.slice(0, 6), userAboutInformation});
+
+  }else{
+    let recommendedBlogsArray = await Blog.find({});
+    recommendedBlogsArray = recommendedBlogsArray.slice(0, 6);
+    res.render("NotFound", {metaDetails: {title: "Blog not found!", description: "The blog you're trying to locate on CoachOutdoor is not found..."}, recommendedBlogs: recommendedBlogsArray});
+  }
 })
 
 router.get("/playground", (req, res)=>{

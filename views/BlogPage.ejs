@@ -1,19 +1,5 @@
 <%- include("Header") -%>
-<div class="recommended-blogs">
-    <h2>You might also like</h2>
-    <%recommendedBlogs.forEach(blog=>{%>
-        <div class="recommended-blog-object">
-          <a href="/blog/<%=blog._id%>">
-            <img src="/images/<%=blog.blogPicture%>"/>
-            <%=blog.title%>
-
-          </a>
-          <div class="blog-description">
-            <a class="user-link" href="/people/<%=blog.userId%>"><i class="fa-solid fa-user"></i> <%=blog.firstName%> <%=blog.lastName%></a>
-          </div>
-        </div>
-    <%})%>
-</div>
+  <%- include("RecommendedBlogs") -%>
 
   <div class="blog-container">
     <div class="intro">

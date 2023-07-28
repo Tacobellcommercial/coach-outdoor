@@ -1,19 +1,5 @@
 <%- include("Header") -%>
-  <div class="recommended-blogs">
-      <h2>You might also like</h2>
-      <%recommendedBlogs.forEach(blog=>{%>
-          <div class="recommended-blog-object">
-            <a href="/blog/<%=blog._id%>">
-              <img src="/images/<%=blog.blogPicture%>"/>
-              <%=blog.title%>
-
-            </a>
-            <div class="blog-description">
-              <a class="user-link" href="/people/<%=blog.userId%>"><i class="fa-solid fa-user"></i> <%=blog.firstName%> <%=blog.lastName%></a>
-            </div>
-          </div>
-      <%})%>
-  </div>
+  <%- include("RecommendedBlogs") -%>
   <div class="category">
     <h1><%=metaDetails.title.toUpperCase()%></h1>
     <%categoryBlogs.forEach(element=>{%>
@@ -59,5 +45,33 @@
         sidebar.style.padding = "4% 0% 0% 0%";
       }
     }
+
+    let categoryBlogs = document.getElementsByClassName("blog-item");
+
+    window.onload = function(){
+      if (window.innerWidth <= 600){
+        Array.prototype.forEach.call(categoryBlogs, (element)=>{
+          element.classList.remove("lower-width");
+        })
+      }else if (window.innerWidth > 600){
+
+        Array.prototype.forEach.call(categoryBlogs, (element)=>{
+          element.classList.add("lower-width");
+        })
+      }
+    }
+
+    window.addEventListener("resize", ()=>{
+      if (window.innerWidth <= 600){
+        Array.prototype.forEach.call(categoryBlogs, (element)=>{
+          element.classList.remove("lower-width");
+        })
+      }else if (window.innerWidth > 600){
+
+        Array.prototype.forEach.call(categoryBlogs, (element)=>{
+          element.classList.add("lower-width");
+        })
+      }
+    })
   </script>
 <%- include("Footer") -%>
