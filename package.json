@@ -1,7 +1,6 @@
 {
   "name": "coach-outdoor",
   "version": "1.0.0",
-  "description": "",
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -14,7 +13,16 @@
     "dotenv": "^16.3.1",
     "ejs": "^3.1.9",
     "express": "^4.18.2",
-    "jsdom": "^22.1.0",
     "mongoose": "^7.3.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tacobellcommercial/coach-outdoor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tacobellcommercial/coach-outdoor/issues"
+  },
+  "homepage": "https://github.com/Tacobellcommercial/coach-outdoor#readme",
+  "devDependencies": {},
+  "description": ""
 }
