@@ -26,6 +26,6 @@ app.use("/", peopleRoute);
 app.use("/", categoryRoute);
 
 
-app.listen(3000, ()=>{
+app.listen(3000 || process.env.PORT, ()=>{
   console.log("Listening on 3000");
 })
