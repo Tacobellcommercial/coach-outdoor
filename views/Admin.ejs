@@ -1,0 +1,66 @@
+<%- include("Header") -%>
+
+  <form class="admin-form" action="/admin/create-blog" method="post">
+    <a href="https://www.amazon.com/AQUAGLIDE-Noyo-90-Inflatable-Kayak/dp/B083JK7YYL/ref=sr_1_20?crid=2C15RDSYO455A&keywords=kayak&qid=1689864111&sprefix=kayak%2Caps%2C128&sr=8-20">Aquaglide Noyo 90 Inflatable Kayak 1 Person</a>
+
+    <h1>Welcome Admin</h1>
+    <h2>Write title of blog post</h2>
+    <input name="title" placeholder="Title..."/>
+    <input name="blogPicture" placeholder="Blog picture..."/>
+    <h2>Write HTML content</h2>
+    <textarea name="htmlContent" rows="8" cols="80"></textarea>
+    <input name="profileId" placeholder="ID...(don't get wrong)"/>
+    <input name="category" placeholder="Category" />
+    <input name="minutes" placeholder="Minutes..." />
+    <input name="altPicture" placeholder="Alt picture description..."/>
+    <input name="metaDescription" placeholder="Enter meta description..."/>
+    <input name="tags" placeholder="Tags separated by commas"/>
+    <button type="submit">+</button>
+  </form>
+
+  <form class="admin-form" action="/admin/create-profile" method="post">
+    <h1>Welcome Admin</h1>
+    <h2>Profile URL</h2>
+    <input name="profile" placeholder="Profile..."/>
+    <h2>Write first name of person</h2>
+    <input name="firstName" placeholder="First name..."/>
+    <h2>Write last name of person</h2>
+    <input name="lastName" placeholder="Last name..."/>
+    <h2>Description of the person</h2>
+    <textarea name="description" rows="8" cols="80"></textarea>
+    <button type="submit">+</button>
+  </form>
+
+  <div class="users">
+    <h1>Users</h1>
+      <%usersArray.forEach(element=>{%>
+          <div class="user-segment">
+              <img src="/images/profile-pictures/<%=element.profilePicture%>"/>
+              <div class="inner-user-information">
+                <h2><%=element.firstName%> <%=element.lastName%></h2>
+                <p><%=element._id%></p>
+              </div>
+          </div>
+      <%})%>
+  </div>
+
+  <div class="modify-blog-posts">
+      <h1>Modify Blog Posts</h1>
+      <%blogsArray.forEach(element=>{%>
+          <form class="blog-item" action="/admin/update-blog" method="post">
+              <a href="/blog/<%=element._id%>"><%=element.title%></a>
+              <p>
+                  <%=element.firstName%> <%=element.lastName%>
+              </p>
+              <h2>Edit tags...</h2>
+              <input name="tags" value="<%=element.tagTable.join(",")%>" />
+              <h2>Edit date...</h2>
+              <input name="date" value="<%=element.date%>" />
+              <h2>Edit meta description...</h2>
+              <input name="metaDescription" value="<%=element.metaDescription%>"/>
+              <input style="display: none;" value="<%=element._id%>" name="id"/>
+              <button type="submit">Make Changes...</button>
+          </form>
+      <%})%>
+  </div>
+<%- include("Footer") -%>

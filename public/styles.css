@@ -1,0 +1,1078 @@
+html{
+  overflow-x: hidden;
+}
+
+/*NAVBAR*/
+
+.navbar-nav .first{
+  color: white;
+  font-family: "Montserrat", sans-serif;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* remove the gap so it doesn't close */
+}
+
+
+/* FOOTER */
+
+.footer{
+  padding: 5% 10% !important;
+}
+
+.footer-information{
+  width: 58%;
+  display: inline-block;
+  margin-right: 5rem;
+}
+
+.footer-information h1{
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+}
+
+.footer-information p{
+  font-family: "Ubuntu", sans-serif;
+  margin-bottom: 1.75rem;
+}
+
+.footer-information a{
+  color: white;
+  font-size: 1.5rem;
+  margin-right: 2rem;
+}
+
+.footer-links{
+  display: inline-block;
+  vertical-align: top;
+  width: 30%;
+}
+
+.footer-links a{
+  display: block;
+  margin-bottom: 1rem;
+  color: white;
+  font-size: 1rem;
+  font-family: "Ubuntu", sans-serif;
+}
+
+.footer-links .section{
+  display: inline-block;
+  margin-right: 2.25rem;
+}
+
+@media (max-width: 1050px){
+  .footer-information{
+    display: block;
+    width: 75%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2rem;
+  }
+
+  .footer-links{
+    display: block;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    margin-right: 1rem;
+    margin-left: 1rem;
+
+  }
+
+  .footer-information a{
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
+
+
+@media (max-width: 750px){
+  .footer-information{
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px){
+  .footer-information p{
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 350px){
+  .footer-information a{
+    font-size: 1.15rem;
+  }
+}
+
+
+/*ADMIN FORM*/
+
+.admin-form{
+  width: 50%;
+  text-align: center;
+  background-color: #90ba79;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2rem;
+  padding: 2.5%;
+  margin-bottom: 2rem;
+  border-radius: 5px;
+}
+
+.admin-form a{
+  display: block;
+}
+
+.admin-form h1{
+  font-family: "Montserrat", sans-serif;
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-form h2{
+  font-family: "Roboto", sans-serif;
+  color: white;
+  font-size: 1.75rem;
+}
+
+.admin-form input{
+  font-size: 1rem;
+  font-family: "Roboto Mono", sans-serif;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  transition: 0.25s all;
+  padding: 0.5%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1rem;
+}
+
+.admin-form input:focus{
+  padding: 1%;
+}
+
+.admin-form textarea{
+  border-radius: 5px;
+  border: none;
+  resize: none;
+  font-size: 1rem;
+  font-family: "Roboto", sans-serif;
+  outline: none;
+}
+
+.admin-form button{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1rem;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.5rem;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+}
+
+.users{
+  margin-top: 5%;
+  text-align: center;
+}
+
+.user-segment{
+  display: inline-block;
+}
+
+.user-segment .inner-user-information{
+  display: inline-block;
+}
+
+.user-segment .inner-user-information p{
+  font-size: 1.25rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.user-segment img{
+  width: 30%;
+  border-radius: 50%;
+  display: inline;
+}
+
+.modify-blog-posts h1{
+  margin-bottom: 1.75rem;
+}
+
+.modify-blog-posts{
+  text-align: center;
+  padding: 5%;
+}
+
+.modify-blog-posts .blog-item{
+  background-color: #d9d8d7;
+  border-radius: 5px;
+  color: black;
+}
+
+.modify-blog-posts .blog-item a{
+  font-family: "Ubuntu", sans-serif;
+  font-size: 1.25rem;
+}
+
+.modify-blog-posts .blog-item button{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3rem;
+  margin-bottom: 2%;
+}
+
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+/*HOME PAGE*/
+
+.home-container{
+  padding: 0% 15%;
+  text-align: center;
+}
+
+.home-container h1{
+  text-align: center;
+  margin-bottom: 1.75rem;
+  padding: 1.75%;
+  border-top: 1px dashed gray;
+  border-bottom: 1px dashed gray;
+}
+
+.latest-blogs, .popular-in-hunting, .popular-in-fishing, .popular-in-camping{
+  margin-bottom: 3rem;
+  margin-top: 3rem;
+}
+
+.blog-item{
+  width: 21%;
+  margin-left: 3rem;
+  margin-right: 3rem;
+  display: inline-table;
+  overflow-x: hidden;
+  margin-bottom: 1rem;
+}
+
+.blog-item a{
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-family: "Ubuntu", sans-serif;
+  width: 100%;
+  display: block;
+  color: black;
+  transition: color 0.25s;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.blog-item a:hover{
+  color: green;
+}
+
+.blog-item img{
+  width: 100%;
+  height: 160px;
+  display: block;
+  object-fit: cover;
+  object-position: top;
+}
+
+.blog-item .category-tag{
+  background-color: black;
+  font-size: 0.75rem;
+  color: white;
+  display: inline-block;
+  padding: 1%;
+  width: auto;
+  float: left;
+  border-radius: 5px;
+  font-weight: 900;
+  font-family: "Roboto Mono", sans-serif;
+}
+
+.blog-item .category-tag:hover{
+  color: gray;
+}
+
+.blog-item i{
+  float: left;
+  margin-left: 1rem;
+}
+
+.blog-item i a{
+  display: inline-block;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.8rem;
+  width: auto;
+  margin-bottom: 0;
+}
+
+@media (max-width: 1450px){
+
+  .blog-item{
+    width: 21%;
+  }
+
+  .blog-item a{
+    font-size: 0.8rem;
+  }
+
+  .blog-item img{
+    height: 100px;
+  }
+}
+
+@media (max-width: 1200px){
+
+  .blog-item{
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+    width: 25%;
+  }
+}
+
+@media (max-width: 1000px){
+  .home-container{
+    padding: 10% 5%;
+  }
+}
+
+@media (max-width: 850px){
+  .blog-item{
+    width: 30%;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+  }
+  .blog-item a{
+    font-size: 0.75rem;
+  }
+
+  .blog-item .category-tag{
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 670px){
+  .home-container{
+    padding: 5% 2.5%;
+  }
+}
+
+@media (max-width: 600px){
+  .blog-item{
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .blog-item a{
+    display: inline-block;
+    width: 25%;
+  }
+
+  .inner-link, .category-tag{
+    margin-left: 15px;
+  }
+
+  .blog-item img{
+    width: 100%;
+    display: inline-block;
+  }
+
+  .blog-item .blog-details{
+    display: inline-block;
+    width: 58%;
+  }
+
+  .blog-item .inner-link{
+    display: block;
+    width: 100%;
+  }
+}
+
+@media(max-width: 500px){
+  .blog-item .blog-details{
+    width: 70%;
+  }
+
+  .blog-item img{
+    height: 70px;
+  }
+}
+
+
+
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+/* Blog Layout */
+
+.recommended-blogs{
+  position: absolute;
+  width: 30%;
+  margin-left: auto;
+  margin-left: 67%;
+  padding-top: 4%;
+  /* transition: 0.5s all; */
+
+}
+
+.recommended-blog-object{
+  width: 45%;
+  margin-bottom: 30px;
+  display: inline-table;
+}
+
+.recommended-blog-object a{
+  font-size: 0.9rem;
+  text-decoration: none;
+  font-family: "Ubuntu", sans-serif;
+  color: black;
+  transition: 0.25s all;
+  margin-bottom: 10px;
+  display: block;
+}
+
+
+.recommended-blog-object a:hover{
+  color: green;
+}
+
+.recommended-blog-object img{
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.recommended-blog-object .user-link{
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.recommended-blog-object .user-link:hover{
+  color: gray;
+}
+
+@media (max-width: 1560px){
+  .recommended-blogs{
+    width: 35%;
+  }
+}
+
+@media (max-width: 1150px){
+  .recommended-blogs a{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 1000px){
+
+  .recommended-blogs h2{
+    font-size: 1.5rem;
+  }
+
+  .recommended-blogs a{
+    font-size: 0.75rem;
+  }
+
+  .recommended-blog-object .user-link{
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 850px){
+  .recommended-blogs{
+    display: none;
+  }
+}
+
+
+
+
+.blog-container{
+  width: 58%;
+  padding: 4%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-container .title-intro{
+  width: 75%;
+  font-size: 2.3rem;
+}
+
+.blog-container .page-information{
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.blog-container .page-information a, .blog-container .page-information p{
+  color: gray;
+  margin: 0;
+  font-size: 1rem;
+  text-decoration: none;
+  font-family: "Ubuntu", sans-serif;
+}
+
+.blog-container .page-information p{
+  font-size: 1.15rem;
+}
+
+.blog-container img{
+  width: 70%;
+}
+
+
+@media (max-width: 1240px){
+  .blog-container .title-intro{
+    font-size: 2.1rem;
+  }
+
+}
+
+@media (max-width: 1056px){
+  .blog-container .title-intro{
+    font-size: 1.8rem;
+  }
+
+  .blog-container .page-information p{
+    font-size: 1.1rem;
+  }
+
+  .blog-container .page-information a{
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 900px){
+  .blog-container .title-intro{
+    font-size: 1.7rem;
+  }
+
+  .blog-container img{
+    width: 70%;
+  }
+}
+
+@media (max-width: 700px){
+  .blog-container .title-intro{
+    font-size: 1.5rem;
+  }
+}
+
+.accordion{
+  width: 70%;
+  margin-top: 2.5rem;
+}
+
+.accordion .accordion-body a{
+  font-family: "Roboto Mono", sans-serif;
+}
+
+.accordion-body a{
+  border-bottom: 1px solid gray;
+  display: block;
+  text-decoration: none;
+  font-size: 1rem;
+  font-family: "Ubuntu", sans-serif;
+  color: gray;
+  margin-bottom: 1rem;
+}
+
+
+.paragraph-segment{
+  margin-top: 2.5rem;
+  width: 70%;
+}
+
+.paragraph-segment h2{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.paragraph-segment p{
+  font-size: 1.25rem;
+  font-family: "Ubuntu", sans-serif;
+  color: #6e6e6e;
+  margin-bottom: 3.25rem;
+}
+
+.inner-image-container{
+  margin-bottom: 2.5rem;
+}
+
+.inner-image-container img{
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.inner-image-container p{
+  margin: 0;
+  font-size: 1rem;
+  text-align: center;
+  padding: 1%;
+  font-family: sans-serif;
+}
+
+.bullet-point-underline li{
+  font-size: 1.25rem;
+  border-bottom: 1px solid gray;
+  padding: 1%;
+  transition: all 0.25s;
+}
+
+.bullet-point-underline li a{
+  text-decoration: none;
+}
+
+.bullet-point-underline li:hover{
+  padding: 1.5%;
+}
+
+@media (max-width: 1600px){
+
+  .inner-image-container p{
+    font-size: 0.9rem;
+  }
+}
+
+@media(max-width: 1150px){
+  .paragraph-segment p{
+    font-size: 1rem;
+  }
+
+  .inner-image-container p{
+    font-size: 0.8rem;
+  }
+
+  .bullet-point-underline li{
+    font-size: 1rem;
+  }
+
+  .blog-container{
+    width: 70%;
+  }
+}
+
+@media(max-width: 850px){
+
+  .blog-container{
+    width: 100%;
+    padding: 5%;
+  }
+
+  .blog-container .intro{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .inner-image-container img{
+    width: 70%;
+    margin: 0;
+  }
+
+  .inner-image-container p{
+    text-align: left;
+  }
+
+  .intro .title-intro{
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .blog-container .page-information p{
+    font-size: 1rem;
+  }
+
+  .accordion{
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .paragraph-segment{
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .paragraph-segment p{
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 650px){
+  .paragraph-segment{
+    width: 90%;
+  }
+
+  .inner-image-container img{
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+  }
+
+  .inner-image-container p{
+    text-align: center;
+  }
+}
+
+@media (max-width: 550px){
+  .paragraph-segment{
+    width: 100%;
+  }
+}
+
+.blog-container .about-the-author{
+  margin-top: 10rem;
+  width: 75%;
+  text-align: center;
+}
+
+.blog-container .about-the-author hr{
+  border-top: 2px dashed gray;
+}
+
+
+
+.blog-container .about-the-author-details{
+  /* display: inline-block; */
+}
+
+.blog-container .about-the-author img{
+  border-radius: 50%;
+  width: 15%;
+}
+
+.about-the-author a{
+  font-size: 1.25rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  text-decoration: none;
+}
+
+.about-the-author p{
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: block;
+  color: gray;
+}
+
+@media (max-width: 1600px){
+  .about-the-author p{
+    font-size: 0.8rem;
+  }
+
+  .blog-container .about-the-author img{
+    width: 18%;
+  }
+}
+
+@media (max-width: 850px){
+  .blog-container .about-the-author{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5.8rem;
+  }
+
+  .blog-container .about-the-author p{
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 700px){
+  .blog-container .about-the-author img{
+    width: 25%;
+  }
+}
+
+
+
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+/* PEOPLE SECTION */
+
+
+.person-container{
+  width: 75%;
+  padding-top: 2%;
+  padding-left: 13%;
+}
+
+.person-container .intro a{
+  margin-bottom: 2%;
+  font-size: 2.5rem;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"
+}
+
+.person-container hr{
+  border-top: 2px dashed gray;
+}
+
+.person-container .intro .description-body img{
+  width: 15%;
+  border-radius: 50%;
+  float: left;
+  margin-right: 50px;
+}
+
+.person-container .intro .description-body p{
+  width: 70%;
+  display: inline-block;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.person-container .intro{
+  margin-bottom: 2.5%;
+}
+
+@media (max-width: 1600px){
+  .person-container .intro .description-body p{
+    width: 70%;
+  }
+
+  .person-container .intro .description-body img{
+    width: 18%;
+  }
+}
+
+@media (max-width: 1512px){
+  .person-container .intro .description-body p{
+    width: 75%;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 1269px){
+  .person-container .intro a{
+    font-size: 2rem;
+  }
+
+  .person-container .intro .description-body p{
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 1155px){
+  .person-container .intro{
+    text-align: center;
+  }
+
+  .person-container .intro .description-body img{
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .person-container .intro .description-body p{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 1000px){
+  .person-container .intro .description-body img{
+    width: 21%;
+  }
+}
+
+@media (max-width: 850px){
+
+  .person-container{
+    width: 85%;
+    padding: 2%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 650px){
+  .person-container{
+    text-align: center;
+    padding: 5%;
+    width: 100%;
+}
+
+@media (max-width: 586px){
+  .person-container .intro .description-body img{
+    width: 27%;
+  }
+}
+
+@media (max-width: 480px){
+  .person-container .intro .description-body img{
+    width: 30%;
+  }
+}
+
+  .person-container .intro .description-body p{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+
+}
+
+
+.link-header{
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  font-size: 2.5rem;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+}
+
+
+
+
+.posts .blog-post{
+  margin-bottom: 3rem;
+  display: inline-table;
+  width: 25%;
+  margin-right: 1.25%;
+  margin-left: 1.25%;
+}
+
+.posts .blog-post img{
+  width: 100%;
+  display: block;
+  margin-bottom: 1rem;
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.posts .blog-post a{
+  font-size: 1.25rem;
+  font-family: "Ubuntu", sans-serif;
+  width: 100%;
+  display: block;
+  text-decoration: none;
+  color: black;
+  transition: color 0.25s;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.posts .blog-post a:hover{
+  color: green;
+}
+
+.posts .blog-post .sublink{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 900;
+  font-size: 0.8rem;
+  display: block;
+}
+
+@media(max-width: 1586px){
+  .posts .blog-post a{
+    font-size: 1rem;
+  }
+}
+
+@media(max-width: 1269px){
+  .link-header{
+    font-size: 2rem;
+  }
+
+  .posts .blog-post{
+    width: 45%;
+  }
+
+}
+
+
+@media (max-width: 650px){
+
+  .posts{
+    text-align: center;
+  }
+
+  .posts .blog-post{
+    width: 58%;
+  }
+}
+
+@media (max-width: 586px){
+  .posts .blog-post{
+    width: 70%;
+  }
+}
+
+@media (max-width: 480px){
+  .posts .blog-post{
+    width: 85%;
+  }
+}
+
+@media (max-width: 400px){
+  .posts .blog-post{
+    width: 100%;
+  }
+}
+
+/* CATEGORY */
+
+.category{
+  padding: 2%;
+  margin-left: 17.5%;
+  width: 50%;
+  text-align: center;
+  min-height: 1300px;
+}
+
+.category h1{
+  margin-bottom: 2.5rem;
+  border-top: 1px dashed black;
+  border-bottom: 1px dashed black;
+  padding: 2%;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.category .lower-width{
+  width: 35%;
+}

@@ -1,0 +1,33 @@
+<%- include("Header") -%>
+  <div class="person-container">
+      <div class="intro">
+          <a href="/people/<%=userInformation.userId%>"><%=userInformation.firstName%> <%=userInformation.lastName%></a>
+          <hr />
+          <div class="description-body">
+            <img src="/images/profile-pictures/<%=userInformation.profilePicture%>" alt="jacob delp"/>
+
+              <p>
+                <%=userInformation.description%>
+              </p>
+          </div>
+      </div>
+      <hr />
+
+      <a class="link-header" href="/people/<%=userInformation.userId%>">Posts by <%=userInformation.firstName%> <%=userInformation.lastName%></a>
+
+      <div class="posts">
+          <%userInformation.blogPosts.forEach(blogPost=>{%>
+            <div class="blog-post">
+                <a href="/blog/<%=blogPost._id%>">
+                  <img src="/images/<%=blogPost.blogPicture%>"/>
+                  <%=blogPost.title%>
+                </a>
+                <a class="sublink" href="/people/<%=userInformation.userId%>">
+                    <%=userInformation.firstName%> <%=userInformation.lastName%>
+                </a>
+            </div>
+          <%})%>
+
+      </div>
+  </div>
+<%- include("Footer") -%>

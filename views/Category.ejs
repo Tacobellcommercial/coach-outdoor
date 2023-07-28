@@ -1,0 +1,63 @@
+<%- include("Header") -%>
+  <div class="recommended-blogs">
+      <h2>You might also like</h2>
+      <%recommendedBlogs.forEach(blog=>{%>
+          <div class="recommended-blog-object">
+            <a href="/blog/<%=blog._id%>">
+              <img src="/images/<%=blog.blogPicture%>"/>
+              <%=blog.title%>
+
+            </a>
+            <div class="blog-description">
+              <a class="user-link" href="/people/<%=blog.userId%>"><i class="fa-solid fa-user"></i> <%=blog.firstName%> <%=blog.lastName%></a>
+            </div>
+          </div>
+      <%})%>
+  </div>
+  <div class="category">
+    <h1><%=metaDetails.title.toUpperCase()%></h1>
+    <%categoryBlogs.forEach(element=>{%>
+      <div class="blog-item lower-width">
+        <a href="/blog/<%=element._id%>">
+          <img src="/images/<%=element.blogPicture%>" alt="<%=element.altPicture%>"/>
+        </a>
+        <div class="blog-details">
+          <%if (element.title.length > 90){%>
+            <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title.slice(0, 90)%>...</a>
+          <%}else{%>
+            <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title%></a>
+          <%}%>
+          <a href="/category/<%=element.category%>" class="category-tag">
+            <%=element.category.charAt(0).toUpperCase() + element.category.slice(1)%>
+          </a>
+          <i class="fa-solid fa-user"> <a href="/people/<%=element.userId%>"><%=element.firstName%> <%=element.lastName%></a></i>
+        </div>
+      </div>
+    <%})%>
+  </div>
+
+  <script>
+    let sidebar = document.getElementsByClassName("recommended-blogs")[0];
+    let blogContainer = document.getElementsByClassName("category")[0];
+    let navbar = document.getElementsByClassName("navbar")[0];
+
+    window.onscroll = function(){
+      let blogContainerProperties = blogContainer.getBoundingClientRect();
+      let scrollTop = window.scrollY;
+
+      if ((scrollTop + sidebar.getBoundingClientRect().height) > blogContainerProperties.height){
+        sidebar.style.position="absolute";
+        sidebar.style.top = blogContainerProperties.height - sidebar.getBoundingClientRect().height + "px";
+        sidebar.style.padding = "0%";
+
+      }else if (scrollTop >= sidebar.getBoundingClientRect().top){
+          sidebar.style.position="fixed";
+          sidebar.style.padding = "0%";
+          sidebar.style.top = "auto";
+      }else{
+        sidebar.style.position = "absolute";
+        sidebar.style.padding = "4% 0% 0% 0%";
+      }
+    }
+  </script>
+<%- include("Footer") -%>

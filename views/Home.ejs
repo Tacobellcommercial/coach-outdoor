@@ -1,0 +1,95 @@
+<%- include("Header") -%>
+<div class="home-container">
+
+    <div class="popular-in-hunting">
+      <h1><i class="fa-solid fa-shield-halved"></i> Popular in Hunting </h1>
+      <%blogDetails.huntingBlogs.forEach(element=>{%>
+        <div class="blog-item">
+          <a href="/blog/<%=element._id%>">
+            <img src="/images/<%=element.blogPicture%>" alt="<%=element.altPicture%>"/>
+          </a>
+          <div class="blog-details">
+            <%if (element.title.length > 90){%>
+              <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title.slice(0, 90)%>...</a>
+            <%}else{%>
+              <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title%></a>
+            <%}%>
+            <a href="/category/<%=element.category%>" class="category-tag">
+              <%=element.category.charAt(0).toUpperCase() + element.category.slice(1)%>
+            </a>
+            <i class="fa-solid fa-user"> <a href="/people/<%=element.userId%>"><%=element.firstName%> <%=element.lastName%></a></i>
+          </div>
+        </div>
+      <%})%>
+    </div>
+
+    <div class="popular-in-fishing">
+        <h1><i class="fa-solid fa-fish"></i> Popular in Fishing</h1>
+        <%blogDetails.fishingBlogs.forEach(element=>{%>
+          <div class="blog-item">
+            <a href="/blog/<%=element._id%>">
+              <img src="/images/<%=element.blogPicture%>" alt="<%=element.altPicture%>"/>
+            </a>
+            <div class="blog-details">
+              <%if (element.title.length > 90){%>
+                <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title.slice(0, 90)%>...</a>
+              <%}else{%>
+                <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title%></a>
+              <%}%>
+              <a href="/category/<%=element.category%>" class="category-tag">
+                <%=element.category.charAt(0).toUpperCase() + element.category.slice(1)%>
+              </a>
+              <i class="fa-solid fa-user"> <a href="/people/<%=element.userId%>"><%=element.firstName%> <%=element.lastName%></a></i>
+            </div>
+          </div>
+        <%})%>
+
+        <div class="popular-in-camping">
+            <h1><i class="fa-solid fa-campground"></i> Popular in Camping</h1>
+            <%blogDetails.campingBlogs.forEach(element=>{%>
+              <div class="blog-item">
+                <a href="/blog/<%=element._id%>">
+                  <img src="/images/<%=element.blogPicture%>" alt="<%=element.altPicture%>"/>
+                </a>
+                <div class="blog-details">
+                  <%if (element.title.length > 90){%>
+                    <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title.slice(0, 90)%>...</a>
+                  <%}else{%>
+                    <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title%></a>
+                  <%}%>
+                  <a href="/category/<%=element.category%>" class="category-tag">
+                    <%=element.category.charAt(0).toUpperCase() + element.category.slice(1)%>
+                  </a>
+                  <i class="fa-solid fa-user"> <a href="/people/<%=element.userId%>"><%=element.firstName%> <%=element.lastName%></a></i>
+                </div>
+              </div>
+            <%})%>
+         </div>
+
+    </div>
+
+    <div class="latest-blogs">
+      <h1><i class="fa-solid fa-bell"></i> Latest Blogs</h1>
+      <%blogDetails.latestBlogs.forEach(element=>{%>
+          <div class="blog-item">
+            <a href="/blog/<%=element._id%>">
+              <img src="/images/<%=element.blogPicture%>" alt="<%=element.altPicture%>"/>
+            </a>
+            <div class="blog-details">
+              <%if (element.title.length > 90){%>
+                <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title.slice(0, 90)%>...</a>
+              <%}else{%>
+                <a class="inner-link" href="/blog/<%=element._id%>"><%=element.title%></a>
+              <%}%>
+              <a href="/category/<%=element.category%>" class="category-tag">
+                <%=element.category.charAt(0).toUpperCase() + element.category.slice(1)%>
+              </a>
+              <i class="fa-solid fa-user"> <a href="/people/<%=element.userId%>"><%=element.firstName%> <%=element.lastName%></a></i>
+            </div>
+          </div>
+      <%})%>
+
+    </div>
+
+</div>
+<%- include("Footer") -%>
