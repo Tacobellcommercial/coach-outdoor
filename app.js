@@ -5,8 +5,14 @@ const mongoose = require("mongoose");
 
 /*Routes*/
 const homeRoute = require("./routes/home.js");
-const adminRoute = require("./routes/admin.js");
-const blogRoute = require("./routes/blog.js");
+
+try{
+  const adminRoute = require("./routes/admin.js");
+  const blogRoute = require("./routes/blog.js");
+}catch{
+  console.log("Not in main");
+}
+
 const peopleRoute = require("./routes/people.js");
 const categoryRoute = require("./routes/category.js");
 
@@ -20,8 +26,12 @@ app.set("view engine", "ejs");
 
 
 app.use("/", homeRoute);
-app.use("/admin", adminRoute);
-app.use("/", blogRoute);
+try{
+  app.use("/admin", adminRoute);
+  app.use("/", blogRoute);
+}catch{
+  console.log("Not in main");
+}
 app.use("/", peopleRoute);
 app.use("/", categoryRoute);
 
