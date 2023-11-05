@@ -9,7 +9,7 @@ router.get("/", (req, res)=>{
 
 const descriptionParameter = "Discover the ultimate outdoor adventure companion at Coach Outdoor! Explore our in-depth reviews on hunting, camping, and fishing gear to make informed decisions. Unleash your inner explorer with expert insights, unbiased recommendations, and valuable tips. Experience the great outdoors like never before with Coach Outdoor's trusted guidance. Start your journey today!"
 router.get("/home", async (req, res)=>{
-
+  console.log(req.headers);
   const huntingBlogs = await Blog.find({tagTable: {$in: ["hunting"]}});
   const fishingBlogs = await Blog.find({tagTable: {$in: ["fishing"]}});
   const campingBlogs = await Blog.find({tagTable: {$in: ["camping"]}});
