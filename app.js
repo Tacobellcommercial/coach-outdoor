@@ -23,7 +23,7 @@ try{
 }
 /**/
 
-mongoose.connect("mongodb+srv://tacobellcommercial:"+process.env.PASSWORD+"@cluster0.nqgcogu.mongodb.net/")
+mongoose.connect("mongodb+srv://tacobellcommercial:"+process.env.CO_PASSWORD+"@cluster0.nqgcogu.mongodb.net/")
 
 app.use(express.static("public"));
 app.use(bodyParser.urlencoded({extended: true}));
