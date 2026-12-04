@@ -37,6 +37,6 @@ app.use("/", categoryRoute);
 app.use("/", notfoundRoute);
 
 
-app.listen(3000 || process.env.PORT, ()=>{
+app.listen(process.env.PORT, ()=>{
   console.log("Listening on 3000");
 })
